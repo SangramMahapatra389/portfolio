@@ -1,0 +1,240 @@
+nav{
+     justify-content: space-evenly;
+    align-items: center;
+     display: flex;
+     height: 10vh;
+    color: white;
+    background-color:rgb(1, 1, 40) ;
+    flex-direction: row;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+ span.lefttext { margin-left: 6px; 
+     font-style: italic;
+font-family: sans-serif;
+font-size: 1.9rem;
+font-weight: 600;
+}
+nav .left{ font-weight: 700;
+    font-style: italic;
+font-family: sans-serif;
+font-size: 2.1rem;
+color: rgb(11, 219, 21);
+ margin-left: 30px;
+ 
+ 
+}
+.right{ color: rgb(206, 202, 198);
+    display: flex;
+    justify-content:space-evenly;
+    width: 90vw;
+    margin-left: 40vw;
+}
+ .right .icon i{ font-size: 1.3rem;
+    color: white;
+    row-gap: 30px;
+    display: inline;
+    margin-left: 60px;
+    justify-content: space-evenly;
+     
+}
+.icon a:nth-child(1) {
+  color: rgb(41, 41, 233);
+}
+.icon a:nth-child(1) i {
+  color: #1877f2; /* Facebook’s signature blue */
+}
+.icon a:nth-child(2) i {
+    color: rgb(13, 226, 13);
+}
+.icon a:nth-child(3) i{
+    color: rgb(250, 247, 249);
+}
+.icon a:nth-child(4) i{
+    color: rgb(83, 83, 249);
+}
+.icon a:nth-child(5) i{
+    color: white;
+}
+span {
+    color: blanchedalmond;
+}
+
+ul a:hover {
+     color: rgb(220, 185, 8);
+font-size: 1.1rem;
+}
+nav ul :active { color: red;}
+ body{ background-color: rgb(1, 1, 21);
+}
+ .first{ width: 100vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 23px;
+    height:90vh;
+    
+ }
+ .leftsec { margin-left: 30px;
+    width: 45vw;
+    color: white;
+    font-family: sans-serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 3rem;
+    margin: 50px;
+ }
+ .rightsec img{ padding: 0;
+    color: white;
+   height: 400px;
+   background-size: cover;
+   margin-right: 90px;
+   margin-top: 150px;
+   border-radius: 50%;
+   box-shadow: 0 0 0.8rem #fff , inset 0 0 0.8rem white, 
+   0 0 2rem  rgb(71, 12, 125) , inset 0 0 2rem rgb(69, 8, 127) ;
+   
+ }
+ .name { color: rgb(65, 6, 119);}
+ #element {
+    color: rgb(56, 7, 103);
+ }
+ body hr{
+    background-color: rgb(19, 4, 33);
+    height: 1px;
+    width: 80vw;
+   margin-left: 10vw;
+ }
+  section h2 { font-family: sans-serif;
+    font-style: italic;
+    color: rgb(182, 188, 188);
+    margin-left: 10vw;
+    margin-top: 20px;
+ }
+   .textline { font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    color: rgb(155, 153, 148);
+     margin: 10px 8vw 0 8vw ;
+   }
+
+ .Sidebar a{ display: flex;
+    padding: 20px;
+    text-decoration: none;
+    color:  white;
+    font-family: sans-serif;
+    font-style: italic;
+    font-weight: 550;
+    width: 10vw;
+    justify-content: center;
+    margin-top: 20px;
+    text-transform: uppercase;
+
+ }
+ main { display: flex;}
+ .Sidebar { border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    background-color: rgb(124, 7, 234);
+    display: flex;
+    height: 100vh;
+    
+ }
+ .btn-cont{ margin-top: 55px;
+    display: flex;
+    gap: 20px;
+ }
+ .btn-cont button { background-color:white;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    padding: 1px 4px 1px 4px;
+    color:  rgb(1, 1, 40)  ;
+ }
+ .btn-cont button:nth-child(1) { padding: 3px 6px 3px 6px;
+     border: 3px solid white ;
+    border-top-left-radius:11px ;
+ }
+ .btn-cont button:nth-child(1):hover {
+    background-color: transparent;
+    color: rgba(252, 249, 249, 0.999) ;
+    border: 3px solid white;
+ }
+ .btn-cont button:nth-child(2) { padding: 3px 6px 3px 6px;
+     border: 3px solid white ;
+    border-bottom-right-radius: 11px ;
+    background-color: transparent;
+    color: white;
+ }
+nav i{
+   color: red;
+   margin-left: 2rem;
+   font-size: 1.8rem;
+}
+.inputt{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-top: 6rem;
+}
+.inputt  input { height: 3rem;
+   width: 17rem;
+   color: rgb(208, 204, 204);
+   border-radius: 0.7rem;
+   background-color: transparent;
+   border: 2px solid rgb(13, 255, 5);
+   padding-left: 1rem;
+   box-shadow: 0 0 10px rgb(13, 255, 5) , inset 0 0 5px rgb(13, 255, 5);
+}
+::placeholder {color: rgb(196, 200, 196);
+font-family: sans-serif;
+font-style: italic;
+font-weight: 400;
+}
+footer { height: 80vh;
+    background-color: rgb(1, 1, 21);
+}
+.tel {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   margin-top: 2rem;
+}
+.tel input {height: 3rem;
+   width: 17rem;
+   color: rgb(208, 204, 204);
+   border-radius: 0.7rem;
+   background-color: transparent;
+   border: 2px solid rgb(13, 255, 5);
+   padding-left: 1rem;
+   box-shadow: 0 0 10px rgb(13, 255, 5) , inset 0 0 5px rgb(13, 255, 5);
+}
+.mail { display: flex;
+   align-items: center;
+   justify-content: center;
+   margin-top: 2rem;
+}
+.mail input {height: 3rem;
+   width: 17rem;
+   color: rgb(208, 204, 204);
+   border-radius: 0.7rem;
+   background-color: transparent;
+   border: 2px solid rgb(13, 255, 5);
+   padding-left: 1rem;
+   box-shadow: 0 0 10px rgb(13, 255, 5) , inset 0 0 5px rgb(13, 255, 5);
+
+}
+.other {display: flex;
+   align-items: center;
+   justify-content: center;
+   margin-top: 2rem; 
+}
+.other input {height: 3rem;
+   width: 17rem;
+   color: rgb(208, 204, 204);
+   border-radius: 0.7rem;
+   background-color: transparent;
+   border: 2px solid rgb(13, 255, 5);
+   padding-left: 1rem;
+   box-shadow: 0 0 10px rgb(13, 255, 5) , inset 0 0 5px rgb(13, 255, 5);
+}

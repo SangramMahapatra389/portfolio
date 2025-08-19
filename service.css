@@ -1,0 +1,76 @@
+*{ padding: 0;
+    margin: 0;
+}
+.screen{ height: 90vh;
+    width: 100vw;
+    background-color: rgb(1, 1, 40) ;
+    color: white;
+
+}
+.service {
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    color: azure;
+    background-color:rgb(1, 1, 40);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: 3px solid rgb(251, 248, 248);
+    border-radius: 5px;
+    padding:  10px 10px;
+     
+}
+.sub h2{ color: rgba(9, 251, 9, 0.766);
+font-family: sans-serif;
+text-transform: uppercase;
+margin-left: 1rem;
+margin-top:2rem ;}
+.sub p {
+    color: rgb(188, 188, 188);
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+    margin-left: 1rem;
+}
+.sub2 h2{ color: rgba(9, 251, 9, 0.766);
+font-family: sans-serif;
+text-transform: uppercase;
+margin-left: 1rem;
+margin-top:2rem ;} 
+.sub2 p { color: rgb(188, 188, 188);
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+    margin-left: 1rem;
+}
+.sub3 h2{ color: rgba(9, 251, 9, 0.766);
+font-family: sans-serif;
+text-transform: uppercase;
+margin-left: 1rem;
+margin-top:2rem ;
+ }
+.sub3 p { color: rgb(188, 188, 188);
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+    margin-left: 1rem; 
+}
+.sub4 h2{ color: rgba(9, 251, 9, 0.766);
+font-family: sans-serif;
+text-transform: uppercase;
+margin-left: 1rem;
+margin-top:2rem ;} 
+.sub4 p { color: rgb(188, 188, 188);
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: capitalize;
+    margin-left: 1rem; 
+}
+body {
+    background-color:rgb(1, 1, 40) ;
+}
+.sub h1 { display: flex;
+    color: rgb(199, 8, 8);
+    text-transform: uppercase;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    border: 3px solid white;
+}

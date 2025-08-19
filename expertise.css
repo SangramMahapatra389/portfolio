@@ -1,0 +1,39 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+ i { font-size: 3rem;
+    color: rgb(117, 112, 109);
+    margin-left: 1rem;
+}
+.screeen {
+    display: ;
+    flex-direction: c;
+}
+p {
+    font-size: 3rem;
+}
+div .line1{ background-color: orange;
+    height: 0.5rem;
+    width: 70vw;
+    margin-left: 1rem;
+}
+div .line2 {
+    background-color: rgb(10, 98, 241);
+     height: 0.5rem;
+    width: 66vw;
+    margin-left: 1rem;
+
+}
+div .line3 {
+     background-color: rgb(209, 206, 17);
+     height: 0.5rem;
+    width: 30vw;
+    margin-left: 1rem;
+
+}
+
+h1{ font-family:sans-serif ;
+    color: rgb(75, 165, 6);
+    font-style: italic;
+    margin-left: 1rem;
+    margin-top: 1rem;
+}
